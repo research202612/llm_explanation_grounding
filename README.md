@@ -148,8 +148,4 @@ The notebooks, result folders, and CSV labels use the earlier working name of th
 - **RQ4 statistics.** Notebook 04 writes tests at the case × repetition level (`rq4_statistical_tests.csv`); the paper uses the case-level analysis from notebook 06 (`rq4_caselevel_friedman_wilcoxon_holm.csv`).
 - In E3 and E4 the temporal split is fixed, so the three seeds vary only model training; Logistic Regression is deterministic and therefore shows zero standard deviation there.
 
-## Citation
 
-```
-TBD
-```
