@@ -1,0 +1,5 @@
+﻿condition,role,evidence constraint + verification,refinement pass,length instruction,change vs Full
+Full pipeline,Justification role,yes,yes (T=0.0),2-4 sentences,-
+No role separation,generic assistant,yes,no,2-4 sentences,role line replaced; no refinement
+No evidence constraint,Justification role,no (free reasoning),no,2-4 sentences,constraint removed; no refinement
+No refinement,Justification role,yes,no,2-4 sentences,refinement removed
