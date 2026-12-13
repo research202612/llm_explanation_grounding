@@ -1,0 +1,29 @@
+﻿judge,generator,comparison,metric,n_cases,mean_Baseline,sd_Baseline,mean_Constrained,sd_Constrained,diff,ci_low,ci_high,t,df,p,dz,p_wilcoxon,p_holm,p_wilcoxon_holm
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained - Baseline (rep mean),ESR,200,0.66766,0.04945,0.87789,0.06758,0.21023,0.19892,0.22154,36.64418,199,0.0,2.59113,0.0,0.0,0.0
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained - Baseline (rep mean),UCR,200,0.32756,0.04864,0.12133,0.06693,-0.20623,-0.2171,-0.19535,-37.39028,199,0.0,-2.64389,0.0,0.0,0.0
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained - Baseline (rep mean),CR,200,0.00478,0.01347,0.00077,0.00522,-0.004,-0.00605,-0.00195,-3.85077,199,0.00016,-0.27229,7e-05,0.00016,7e-05
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained - Baseline (rep mean),EC,200,0.9372,0.08407,0.9824,0.04477,0.0452,0.03393,0.05647,7.90817,199,0.0,0.55919,0.0,0.0,0.0
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained - Baseline (rep 1 only),ESR,200,0.67383,0.08865,0.87272,0.11618,0.19889,0.17877,0.219,19.49905,199,0.0,1.37879,0.0,0.0,0.0
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained - Baseline (rep 1 only),UCR,200,0.32225,0.08737,0.12683,0.1165,-0.19542,-0.21569,-0.17515,-19.01176,199,0.0,-1.34433,0.0,0.0,0.0
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained - Baseline (rep 1 only),CR,200,0.00392,0.02343,0.00045,0.00643,-0.00347,-0.00687,-7e-05,-2.01319,199,0.04544,-0.14235,0.0625,0.04544,0.0625
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained - Baseline (rep 1 only),EC,200,0.942,0.12774,0.977,0.09227,0.035,0.01345,0.05655,3.2021,199,0.00159,0.22642,0.00018,0.00318,0.00036
+Llama-3.3-70B,Qwen3-235B,Constrained - Baseline (rep mean),ESR,200,0.70305,0.05501,0.74418,0.06034,0.04113,0.03046,0.0518,7.59918,199,0.0,0.53734,0.0,0.0,0.0
+Llama-3.3-70B,Qwen3-235B,Constrained - Baseline (rep mean),UCR,200,0.29309,0.0529,0.2482,0.05643,-0.04489,-0.05535,-0.03443,-8.46387,199,0.0,-0.59849,0.0,0.0,0.0
+Llama-3.3-70B,Qwen3-235B,Constrained - Baseline (rep mean),CR,200,0.00387,0.01273,0.00763,0.0191,0.00376,0.00122,0.00631,2.91467,199,0.00397,0.2061,0.00353,0.00794,0.00706
+Llama-3.3-70B,Qwen3-235B,Constrained - Baseline (rep mean),EC,200,0.9732,0.05026,0.9842,0.03781,0.011,0.00319,0.01881,2.77851,199,0.00598,0.19647,0.00509,0.00794,0.00706
+Llama-3.3-70B,Qwen3-235B,Constrained - Baseline (rep 1 only),ESR,200,0.71377,0.08857,0.73772,0.0964,0.02395,0.00646,0.04144,2.69994,199,0.00753,0.19091,0.01434,0.0226,0.04302
+Llama-3.3-70B,Qwen3-235B,Constrained - Baseline (rep 1 only),UCR,200,0.2834,0.08677,0.25395,0.09422,-0.02945,-0.04684,-0.01207,-3.34097,199,0.001,-0.23624,0.00351,0.00399,0.01403
+Llama-3.3-70B,Qwen3-235B,Constrained - Baseline (rep 1 only),CR,200,0.00283,0.019,0.00833,0.03381,0.00551,0.00019,0.01082,2.04415,199,0.04226,0.14454,0.03271,0.08451,0.06542
+Llama-3.3-70B,Qwen3-235B,Constrained - Baseline (rep 1 only),EC,200,0.968,0.08373,0.978,0.06586,0.01,-0.00391,0.02391,1.41778,199,0.15782,0.10025,0.1293,0.15782,0.1293
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Constrained - Baseline (rep mean),ESR,200,0.71456,0.05996,0.94015,0.04959,0.22559,0.21419,0.23699,39.02157,199,0.0,2.75924,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Constrained - Baseline (rep mean),UCR,200,0.27698,0.05913,0.05772,0.04904,-0.21926,-0.23032,-0.20821,-39.10947,199,0.0,-2.76546,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Constrained - Baseline (rep mean),CR,200,0.00846,0.0155,0.00214,0.00737,-0.00633,-0.00876,-0.00389,-5.11975,199,0.0,-0.36202,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Constrained - Baseline (rep 1 only),ESR,200,0.72618,0.10154,0.9459,0.07557,0.21972,0.20234,0.23709,24.93906,199,0.0,1.76346,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Constrained - Baseline (rep 1 only),UCR,200,0.26582,0.098,0.05144,0.0738,-0.21438,-0.23137,-0.19739,-24.87843,199,0.0,-1.75917,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Constrained - Baseline (rep 1 only),CR,200,0.008,0.03012,0.00266,0.01776,-0.00534,-0.0103,-0.00038,-2.12187,199,0.03509,-0.15004,0.02638,0.03509,0.02638
+Mistral-Large-3 (fixed claims),Qwen3-235B,Constrained - Baseline (rep mean),ESR,200,0.74412,0.05894,0.82813,0.05909,0.08401,0.0741,0.09391,16.72085,199,0.0,1.18234,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Qwen3-235B,Constrained - Baseline (rep mean),UCR,200,0.24927,0.05735,0.16345,0.06002,-0.08582,-0.09579,-0.07585,-16.97474,199,0.0,-1.2003,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Qwen3-235B,Constrained - Baseline (rep mean),CR,200,0.00661,0.01177,0.00842,0.01521,0.00181,-0.0004,0.00403,1.61356,199,0.10821,0.1141,0.05992,0.10821,0.05992
+Mistral-Large-3 (fixed claims),Qwen3-235B,Constrained - Baseline (rep 1 only),ESR,200,0.74404,0.09196,0.82413,0.10706,0.08008,0.06187,0.0983,8.67025,199,0.0,0.61308,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Qwen3-235B,Constrained - Baseline (rep 1 only),UCR,200,0.24705,0.08964,0.16808,0.10359,-0.07897,-0.09667,-0.06127,-8.79787,199,0.0,-0.6221,0.0,0.0,0.0
+Mistral-Large-3 (fixed claims),Qwen3-235B,Constrained - Baseline (rep 1 only),CR,200,0.00891,0.02963,0.00779,0.02972,-0.00112,-0.00601,0.00378,-0.4494,199,0.65363,-0.03178,0.64841,0.65363,0.64841

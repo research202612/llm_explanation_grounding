@@ -1,0 +1,9 @@
+﻿judge,generator,condition,ESR,UCR,CR,EC
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Baseline,0.6677 ± 0.0948,0.3276 ± 0.0926,0.0048 ± 0.0245,0.9372 ± 0.1200
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained,0.8779 ± 0.1117,0.1213 ± 0.1114,0.0008 ± 0.0118,0.9824 ± 0.0682
+Llama-3.3-70B,Qwen3-235B,Baseline,0.7030 ± 0.0947,0.2931 ± 0.0918,0.0039 ± 0.0220,0.9732 ± 0.0775
+Llama-3.3-70B,Qwen3-235B,Constrained,0.7442 ± 0.0987,0.2482 ± 0.0960,0.0076 ± 0.0305,0.9842 ± 0.0648
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Baseline,0.7146 ± 0.1041,0.2770 ± 0.1024,0.0085 ± 0.0309,nan ± nan
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Constrained,0.9401 ± 0.0796,0.0577 ± 0.0778,0.0021 ± 0.0157,nan ± nan
+Mistral-Large-3 (fixed claims),Qwen3-235B,Baseline,0.7441 ± 0.0945,0.2493 ± 0.0936,0.0066 ± 0.0252,nan ± nan
+Mistral-Large-3 (fixed claims),Qwen3-235B,Constrained,0.8281 ± 0.1009,0.1635 ± 0.0992,0.0084 ± 0.0303,nan ± nan

@@ -1,0 +1,9 @@
+﻿judge,generator,condition,n_explanations,n_claims,n_unsupported,n_contradicted,n_limitation,share_expl_with_unsupported,wilson_low,wilson_high
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Baseline,1000,9627,3111,45,164,1.0,0.9962,1.0
+Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained,1000,10838,1346,8,8,0.645,0.6148,0.6741
+Llama-3.3-70B,Qwen3-235B,Baseline,1000,11729,3398,42,129,1.0,0.9962,1.0
+Llama-3.3-70B,Qwen3-235B,Constrained,1000,11173,2765,78,64,0.977,0.9657,0.9846
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Baseline,1000,9627,2632,78,0,0.994,0.987,0.9972
+Mistral-Large-3 (fixed claims),Gemini-3.5-Flash-Lite,Constrained,1000,10838,640,21,0,0.422,0.3917,0.4529
+Mistral-Large-3 (fixed claims),Qwen3-235B,Baseline,1000,11729,2879,74,0,1.0,0.9962,1.0
+Mistral-Large-3 (fixed claims),Qwen3-235B,Constrained,1000,11173,1819,89,0,0.893,0.8723,0.9107
