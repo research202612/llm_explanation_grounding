@@ -1,0 +1,244 @@
+{"key": "d4ccd8de5c4ddca2aede6f017f541bcfeb9a48440161b90e47c50a30c077c27c", "text": "OK"}
+{"key": "8f365e76e906e4198ccccbcda008f0fd202cece403c2b5dced4fef2cddeb891c", "text": "OK"}
+{"key": "fa7a9eb27cabea6a68d403ed790f176764e741368336f63dc133d31733443b53", "text": "OK"}
+{"key": "59a72920e010195a04f7f49d8b1380ecc036e1b1db26b55a4c6a6216c1a5f564", "text": "OK"}
+{"key": "bd1eefbf673d6388846a9ca52159d0e9ab6474752c913584030d1faebb688854", "text": "CLARIFY|amount threshold and time range"}
+{"key": "f27f014abb0f9e8aafe223f879d566e15b48f8aee96de6640ddc092caa02238d", "text": "CLARIFY|amount threshold and time range"}
+{"key": "69945243518f1179e7d4f6e9bbcf6c3461b974a320472b44fc01ea586ad8329d", "text": "AND|USD Value|>=|17000;Year|==|2021"}
+{"key": "5d2a11a72f2dd2bf402b3de6c61b83f48747e3688a8e21a4454d466d4ffbc622", "text": "AND|Year|==|2020"}
+{"key": "c7ff8b9193b324a11c630fc388a3282a2f0f52c2df9dab7291a3b19c644488c0", "text": "AND|USD Value|>=|1500"}
+{"key": "68a54ec71e381ddff7250240b009285e764f8bc0c0f19ad9a8f71e8bef7741c7", "text": "CLARIFY|criteria for odd transactions"}
+{"key": "178b8e0df272b3d2c9f823242e2f49f0c792c442312fcf05cd873800d6f6205c", "text": "OR|USD Value|>=|11000;Month|==|7"}
+{"key": "0c69dad7040a9ed10090201da754abcd2337f4188bf532e7e85e27d60a57379e", "text": "AND|USD Value|between|15000,30000"}
+{"key": "913940a9841906127ba188e0642134c1eaa689f52668d8b82771ebc10bcf66b2", "text": "AND|USD Value|>=|18000;Year|==|2022"}
+{"key": "b0b60d1cd177cef2b6a1e16555962b3eb78158f8a46e120cc6d1272f50771dfb", "text": "AND|USD Value|>=|16000;Year|==|2020"}
+{"key": "41d51b8931f26ddec400a53ca9d99e19f09b9fd75c15f4a92cc7fe4fbfc4efa8", "text": "CLARIFY|amount threshold"}
+{"key": "751ca4575b19417a93a97d006325978b066857bb45de3b4f38a8e969b1ed4f32", "text": "AND|USD Value|>=|8000"}
+{"key": "12326cc2ce218245c3cb01d3074dbba7c2d3c030ce9efea75f2d1b4c112028e4", "text": "AND|USD Value|>|13000;Hour|==|11"}
+{"key": "4a143f8e32e814893d9763f8f1565257b64d34bd01b060150a149a7cca32b6a8", "text": "CLARIFY|time range for \"recent\" and definition of \"summer\""}
+{"key": "c6869543164a29e4e813616f8feec6b0f26d01bd1eb92338b49933cdd65f6142", "text": "AND|USD Value|>=|15000;Year|==|2024"}
+{"key": "4ca5e2b9896facf74a2aa430f37c675be83f7f9928a1378a402a330ff42b6969", "text": "AND|USD Value|>=|8000;Year|==|2022"}
+{"key": "89d0ba726d59f36e34f7c721f3cdb2ed345256689cca26913ee9cef136d37cd5", "text": "CLARIFY|amount threshold and time range"}
+{"key": "d471712384595b2d01a557f224059b0016eddc96b97a4420042ead7e097f4d43", "text": "AND|USD Value|between|1500,3000"}
+{"key": "64baa27e84a9b5efaa57632de0e788c9d64fb4f248aed5960273b5e358ad4787", "text": "CLARIFY|amount threshold"}
+{"key": "29994eaf2f2bb73b847d95c5d663a1e89a6d20bd284f6dddc0c39e4edf8a05ce", "text": "AND|USD Value|>=|6000;Year|==|2020"}
+{"key": "473f0fcc7c7fdf874dd76952e6fc2b25f60c9a4c90d82a1f69038d767ee62ab0", "text": "AND|USD Value|>=|50000"}
+{"key": "c16f21344b117753bd5a25b0bed82f9df7a813ff0269565be7eb398945a3dc65", "text": "AND|Month|==|6"}
+{"key": "7335702dcbc365a5e4d45d76e3b9a319630124604a2c66a1e6cf10d44085b0df", "text": "AND|USD Value|>=|20000"}
+{"key": "152056be7dd01eec8c1a7d84f5c71c0514d6c9678ee622595688f161685ed9a1", "text": "AND|USD Value|between|2000,5000"}
+{"key": "20deeabe7e9afee57753b64753ea2d8f8991be9ac1650c91bb7943a413bd6b85", "text": "AND|USD Value|>=|3000;Year|==|2022"}
+{"key": "55798c6f503f504815a1945f8e6f4ae970230c6588845df7d3f6752729f800e9", "text": "CLARIFY|time range for \"late-night\""}
+{"key": "9892258d4d3eee9d7ebc4a6dde8c1c15827ba93968225157cb042f66f8ff3e30", "text": "AND|USD Value|between|40000,80000"}
+{"key": "2ab4f79bdab2582c0926df5033fb6018be36d4bb349e0aa7854a5beff1bc4d6e", "text": "AND|USD Value|>|17000;Hour|==|15"}
+{"key": "dbea017cb125cce127e7cdfe8cf9c63c0e4210bc8bb07a6c47203acbf50033df", "text": "AND|Month|==|1"}
+{"key": "cf7f970671e62d64ce98812b1b538b509f18b65b7b4625b06109710f59431986", "text": "AND|USD Value|between|1000,2000"}
+{"key": "de35c61c7f69ac4bab4d3b107b0e2e68008a8573639ab6c62ae8dcbf202fa597", "text": "AND|Year|==|2022"}
+{"key": "fced531d0b04daeb643a6cff6c33d3daf7c92799bd3f292a8ae56b9fd3afae47", "text": "AND|USD Value|>=|19000;Year|==|2023"}
+{"key": "66d502cb65a8fba65f76a2793d68c56035b775fe127b89f05cb4ae7335dd453f", "text": "OR|USD Value|>=|13000;Month|==|9"}
+{"key": "1ca1a8b6295f966fd0602802f70eaa44444109db2b91641295c68c4b24af87e8", "text": "AND|USD Value|>=|3000"}
+{"key": "f290aac3d1169a64a2d7d9ef64144cc5fec0922a33bf756ac5d373e6517e2633", "text": "AND|Year|==|2020"}
+{"key": "ee5ad1b00cf7e307250d1f7ef9f7f4cea78561c17d271c7c09c43015da1086af", "text": "AND|USD Value|>=|2000"}
+{"key": "74c50750532324b6eaa90f24cce3950f2e96fd9277b91798c7b8572ba5644355", "text": "AND|USD Value|>|18000;Hour|==|16"}
+{"key": "e3a077aaa67bbc5371365664cffd79b20fd6572d2875f3545f9d9d4150df6067", "text": "AND|USD Value|between|12000,24000"}
+{"key": "b4ff250c6a089356229a8ddf10861435a388c6b2338103cfdad44d459f94f510", "text": "AND|USD Value|>=|7000;Year|==|2021"}
+{"key": "c1d69d02a8cc16578f893f429db32c516f4caa5068a87d1986d35edfce76c279", "text": "OR|USD Value|>=|5000;Month|==|1"}
+{"key": "43df1f7704eeca55d6d0339b1c227e383a0ca9cd9ee7e4d57df895be7a2ea349", "text": "AND|USD Value|>=|4000;Year|==|2023"}
+{"key": "b8c271a34838df643fbc564f07886edcbcd29319cc440743a533425b6de1e49b", "text": "CLARIFY|definition of odd hours and time range"}
+{"key": "f3992c19898c471f3547d5d26434c9d68db817ff16ce13e0b8e489c2c12314c1", "text": "AND|USD Value|>|14000;Hour|==|12"}
+{"key": "9e27a45a9e55f44cad3a7be48fa7ca60e51ac6ef8c0db9b000105b969064120a", "text": "AND|Year|==|2022"}
+{"key": "f624661d0ce7bdc6a5034d971f69b003dc49b6a24e9de8721a200b586f3c48a3", "text": "AND|USD Value|>=|30000"}
+{"key": "1240e6e03dcc7189573a6a1867399e3be63ce6115b855e959d52e83dfbf1ea23", "text": "AND|USD Value|>|19000;Hour|==|17"}
+{"key": "ccc93f0a1935c7c8068287e3a591d797a8ddf6545b5dbd270240b00f1c4a0065", "text": "CLARIFY|definition of important (e.g., amount threshold, time range, or other criteria)"}
+{"key": "43e87f5d786ec7070593e622e03ba8bb34a0dcc3bdd957b3ce3a82486f7d7814", "text": "AND|USD Value|>=|4000"}
+{"key": "81803ad0dc389578e04d22c0a7d5d3fe9e4d0a157386d2c324490b5fbe193c2f", "text": "AND|USD Value|between|100,500"}
+{"key": "9a01d155d169aac33b7db102bf8842886785b9dcbc4dfbd590aac56d645f457b", "text": "AND|Month|==|9"}
+{"key": "6a3b116dd6f2e11f60dd9255bddaa3fcbe4f31d907aacfa6a4e09788d5e041f8", "text": "AND|USD Value|>=|10000"}
+{"key": "1ee9205f09ff25e1b00978fb160da2bfeb6ba98478c5ee53ec3d834326b805e6", "text": "AND|USD Value|between|4000,8000"}
+{"key": "20cbfc1fd3ff2a5cc21ac727463a0b43cfa8d53939fca67f674b311b8c75d6f6", "text": "AND|USD Value|between|5000,10000"}
+{"key": "0360c950e420662bc570e230ac8fcdd160e390ef8d7c7fdcc65c3703520e0015", "text": "AND|USD Value|>=|9000;Year|==|2023"}
+{"key": "76c279023ad2157a0e83d3cf9bc7783892f1658a73d53bc19f24ec3d82d6da20", "text": "AND|Month|==|7"}
+{"key": "96dd39a39bae5fead84060146f138869fa3fa56e0eb1464b5da75a2f920c5e6e", "text": "AND|USD Value|>|10000;Hour|==|8"}
+{"key": "d254e31bd48a3e87627f869807e84e65a37b3021965dd7452654525de185b37b", "text": "AND|USD Value|>=|9000"}
+{"key": "817770223d842646ad04d640d445d04a244b1ef6bc660ebab7e2973586fafe5b", "text": "AND|USD Value|between|7500,15000"}
+{"key": "50f9f0ff5f047bea731e983dfaea28b73d345ee5d7f693086442a4d39d85b094", "text": "AND|USD Value|between|8000,16000"}
+{"key": "23d9be954c3ffdb56b45a2c5158f6cc50d5b25d76828212fa7b7393993c42689", "text": "AND|USD Value|>=|1000"}
+{"key": "1e169b866f50cee82a2b20e4d47d9892085b1e8734b3cfa74c8d80bc73e18ac2", "text": "CLARIFY|time range"}
+{"key": "c4267e57f577f85e81ec9bd416e5885e28dcc6cbea4ce2dc811a66879a1cce80", "text": "AND|USD Value|>=|7500"}
+{"key": "2d5b1d29202c20b7363814b1311efb311f6401da95400dccf7a8ee3c2d291eb9", "text": "CLARIFY|amount threshold and time range"}
+{"key": "33b633ae46433d3fcd96b2a2ed7c498c500a4932ee253ddc914f4d1828052f47", "text": "AND|USD Value|>|16000;Hour|==|14"}
+{"key": "7f5af66104c0c17d977843f2182506a55883d454445a483afd17bbb089031b29", "text": "CLARIFY|time range"}
+{"key": "ed597c889c1580d7687658928df2d4f3ac3fb871fa2ccd93a0f94e0327614ece", "text": "AND|USD Value|>|12000;Hour|==|10"}
+{"key": "93bbbf1f46f14ee2217b374d7a91dc1a845e61fe75a6bc2619de2bfafa1b204d", "text": "AND|USD Value|between|20000,40000"}
+{"key": "5949a0a3e284a842a06a591404c1c3d35e4192c3cee6f80fe240d0e1e375cc48", "text": "AND|Year|==|2024"}
+{"key": "c18228c5fc1296bbb61ff3cb0a2e68195988c32b6e8cacf9fbae95bb270daf72", "text": "AND|Year|==|2023"}
+{"key": "8fb9352e629a2028c9537bca39df87dba65e109c84ec8903b416f505557e25b2", "text": "AND|USD Value|>=|15000"}
+{"key": "4161f9a6c531ffbe645aa2c2c36546c4f8e6807195d8de239b402aab8f5d0263", "text": "AND|USD Value|between|6000,12000"}
+{"key": "78922aa2dab6189c78188f79fcd6b171d9d68876d99654f92808876c6d62405a", "text": "AND|USD Value|between|3000,6000"}
+{"key": "080139ddc90cd61c7f9ddd5bc15cb9a79745e69c54e565220096a2b1441c39cd", "text": "AND|USD Value|>=|2500"}
+{"key": "65e9dbdb5256b5be11cdf0e2b1a443793120d0ca3fc3b0cf5874c3da75f76d4a", "text": "AND|USD Value|>|15000;Hour|==|13"}
+{"key": "3a64f3a6190d6082ad075f5b10466d17170f1c3b046749f4039c9a445bbfb9d6", "text": "AND|Month|==|5"}
+{"key": "406f1bc47fb3d8fedcf6d56c0a96fb2814396af1321f9a2eb91eb18a2a994aef", "text": "AND|Year|==|2021"}
+{"key": "ab8c3a6585d836240a7a8be41331853414afbee0054ecde3f18f99d17c3d1d1e", "text": "AND|USD Value|>=|20000;Year|==|2024"}
+{"key": "59155168152646378ae68ae39cefbe9c8d514d6de1ac6edf11c956ff45f04733", "text": "AND|Month|==|3"}
+{"key": "99c57942cf54cc4b51c4f629acb984f6931935de9625f785ed7c375bedb3cfbe", "text": "AND|Month|==|2"}
+{"key": "32e892426caa465cfd54ff48e072bfdf4a780e749a3628c8e157ec2b7ba6485c", "text": "OR|USD Value|>=|7000;Month|==|3"}
+{"key": "aaf01f335af080640b3377ff2548699f0c30eedd84fea1058259a061a73f79f1", "text": "AND|USD Value|between|25000,50000"}
+{"key": "0039b43bc9559d50b763bd7dc0bb9b47d7c03e1546397fc6dc96985bdc4dba3d", "text": "AND|USD Value|>=|13000;Year|==|2022"}
+{"key": "9cf3ebe644d2bd50c8f9d3a32437edc4de359888f1dafde8d0c0ccadcd56797b", "text": "AND|Year|==|2024"}
+{"key": "2971023face33202ec27691ad06a61d0c3b8b2a33837ad14dd7c22257e9042b6", "text": "AND|USD Value|>=|500"}
+{"key": "e2305c084bb3dd2c5000669e255fed46923fa7277fb24e1cf1bffcd95402c3cb", "text": "CLARIFY|amount threshold and time range"}
+{"key": "b83f99e2ba5f54faafb51d7cc58c651323177b78534f39353c3a6854b922eede", "text": "AND|Year|==|2023"}
+{"key": "7298b9fde9d69c53081ed64c009c6c000c5efda9e24c0645f622f4899b6901dc", "text": "AND|Month|==|10"}
+{"key": "5a83e24c798f7ebb32d9fb5560e379bd4b6d4b5f8f4bf711392be7f977752ed8", "text": "CLARIFY|frequency threshold and time range"}
+{"key": "b9365e49669fc2fb370ce3ee16477006446c194989f0aee3f55aa5b90c5aad8a", "text": "OR|USD Value|>=|10000;Month|==|6"}
+{"key": "ac2a9d8e4ba23dbe526fc281a8ab455a34b42a56443e025122710598c1768070", "text": "CLARIFY|amount threshold"}
+{"key": "2c155f4da9c532e58ee22ff88aae9d91fc2fcbfdf5844191aca4353e68fa8ea6", "text": "OR|USD Value|>=|8000;Month|==|4"}
+{"key": "5ede86bb78b146f10a0d66646be758a58d4ad83740618b6374db3aa268e9c8d8", "text": "AND|USD Value|>=|5000"}
+{"key": "50f438d9d2d511dff18aaeb6d2d05f5ffbfbbb2dbafbdae98d26db80323ea0b6", "text": "CLARIFY|amount threshold and time range"}
+{"key": "58089e4ad22a5e10c2b18c73e19b31836e81bb9bcfaf24ff866032ea136000ed", "text": "AND|USD Value|>=|12000;Year|==|2021"}
+{"key": "f111545ee3c39a726f45d94ed2470504f610874bf8c71f9097cb795583230415", "text": "AND|Month|==|8"}
+{"key": "1d05f9ab3b9b977f8e4390c402c45f9a9eef470ba3dc5cf8eb678c70e3d5b7fa", "text": "AND|USD Value|between|500,1000"}
+{"key": "d2e9deaccaf004ee8bca697f6c4c2801630c11d8bce8f2ea97ba4584bde23457", "text": "AND|USD Value|>=|5000;Year|==|2024"}
+{"key": "c7a837a2f89ba9ad6ef81aa109ab29fdbe6882f5c162946645ab2247d1590acb", "text": "OR|USD Value|>=|14000;Month|==|10"}
+{"key": "6db1fdb955fb2b2593999573f5dba2964f6268f6524fad24e14ec6a3103ce890", "text": "AND|USD Value|>=|25000"}
+{"key": "866d7eed1e5143b40e2065bed676880f5bdd686c6278f5acf2230e934110a6a6", "text": "AND|USD Value|>|11000;Hour|==|9"}
+{"key": "bb215e89fab4573428432da5b584ac806b07b4ca3970e5ff2517245ea148e5fd", "text": "OR|USD Value|>=|6000;Month|==|2"}
+{"key": "d57d0bc0e37dcd99859aa66fa100a2f6ecddf2c8470e904063a4d7615219784c", "text": "OR|USD Value|>=|9000;Month|==|5"}
+{"key": "9e8f203466a0e680eed6e6adbe323fbd2e27b7dc008b0286b5f7369892d0dfe4", "text": "CLARIFY|definition of suspicious (e.g., amount threshold, time range, or other criteria)"}
+{"key": "254ac11c7a5fef5926d5adada69ba7e0ab54fcc2aa7372e9a9aa435639b0dd5d", "text": "AND|USD Value|>=|10000;Year|==|2024"}
+{"key": "15c6be8b8d457e66bf3fdc7b496f0ac85f4823615048b90e13e14b27bdc439d7", "text": "AND|USD Value|between|75000,150000"}
+{"key": "9e3dfe9d88d6f0a57cf563f40251df699c6604ab28148f7961e8194a2cc26742", "text": "AND|Year|==|2021"}
+{"key": "3ea438ce078d2c1c123acb33a568594a1c9cfc6a4e58b38366dbe35271a291f6", "text": "AND|USD Value|>=|12000"}
+{"key": "c88b713f3b2626c2fabeedf337f4a5ae709fd3febd84971c64f9bdf15d5973a6", "text": "CLARIFY|definition of unusual and specific time range for last month"}
+{"key": "9a11f3b89c933e704f1d02da090e68ae09fd3410793abe2df4c7d55b10b66d26", "text": "AND|Month|==|4"}
+{"key": "fbb26d85fe3b09688376f4ccfff56a2327dd4b6ca04884a8b6055a1b8a9e33f4", "text": "AND|USD Value|between|30000,60000"}
+{"key": "39098e4aaa01a105185c68df58335c10badcc50579c7414853890344186d7ab2", "text": "AND|USD Value|>=|6000"}
+{"key": "50dabddaa2822bb17e172f9dd0de5dcc036ca9b283b650ae7205d32ef2fdb11c", "text": "OR|USD Value|>=|12000;Month|==|8"}
+{"key": "7f3f0a1f3454a83933cee22b13f011331b052d552d7d858fd8d689d4b23eedf3", "text": "AND|USD Value|>=|2000;Year|==|2021"}
+{"key": "2c93603355251e60ba8f608f79f85d46ecd15098b70c911d678648142cf264c6", "text": "AND|USD Value|between|10000,20000"}
+{"key": "23425de12a4f4035719277fb2d16249509602b8430facf7121e979cc275b5140", "text": "AND|USD Value|between|50000,100000"}
+{"key": "555f3b7ed8b3b04a5e9867d8c9dc8548d0ae3c6599d182f493f5ae0575e2ca81", "text": "CLARIFY|amount threshold"}
+{"key": "8e33d21e31afae138a543949a87b2e242cfd4e6df0e9d44cffaad7878f2c6bc1", "text": "AND|USD Value|>=|14000;Year|==|2023"}
+{"key": "29160dbb2416a639e82c79b7c337ee453b65e236093cc1e41770a87e6a150e0c", "text": "AND|USD Value|>=|40000"}
+{"key": "00b0cfdfbeef53f510843e3f2ae95530a4f6365be4d8cd6b156b537c2f33b8a1", "text": "AND|USD Value|>=|11000;Year|==|2020"}
+{"key": "b4a203f95a85a885045db3e03e20b91d6fc475402f9b0189a9869e6824be9bf3", "text": "AND|USD Value|>=|1000;Year|==|2020"}
+{"key": "0842db93c7aff7d5358e1acc45a2151930db59c9e12ba90f1089ea28afc0508e", "text": "AND|USD Value|>=|17000;Year|==|2021"}
+{"key": "91fa679c25701c41a1cee2fa2e206a00704f6699f4bb38ff87b71d2246c030be", "text": "CLARIFY|amount threshold and specific holiday dates"}
+{"key": "0820ae10caabcdd96fcc6d21e54e6cd7c9b1b2f32be3f9d440fdd2ea8b4c5759", "text": "OR|USD Value|>=|11000;Month|==|7"}
+{"key": "5f9a9115940645cb4a69ecf6c67b36f09ea84f5b62f7e3c4504d3630155548ae", "text": "AND|Year|==|2020"}
+{"key": "f966edc7bfbbd7f5a9776445ab8938d5b8382ca74d4819e5d8bd0c054d5e4167", "text": "AND|USD Value|>=|1500"}
+{"key": "3fe3797f16751b9592bf93f43be517ac95459b4926fa7ccc9a0d5ca33cc04ecd", "text": "AND|USD Value|>=|18000;Year|==|2022"}
+{"key": "92555aa91f9c3b7f4088dbd065493c4a8a5feee5e13dc9a0d9785907ba10c5dc", "text": "CLARIFY|amount threshold and time range"}
+{"key": "ed7a46edb7a0a1dba5061b3d9a7c884881b64d8b6d99d52c20f92abea7638e0f", "text": "AND|USD Value|between|15000,30000"}
+{"key": "cea500603329f1d427145803e9dd6a62f407660aa668445a87c6515a4c8493c1", "text": "AND|USD Value|>=|16000;Year|==|2020"}
+{"key": "f37d211b20d1a5fbb714d84895bea7df5932b4884059c382f8c0ef6a18fade30", "text": "CLARIFY|oddness criteria"}
+{"key": "32217e37d7b444e1a3b4e9d3d53f2040fd6546215fcfc28dd8e3deab98fa29af", "text": "CLARIFY|amount threshold and specific time range"}
+{"key": "4b3adf601bab7db26e3f7756d000aee71f3dc8391faa309e99dc24d05da40da5", "text": "AND|USD Value|>=|6000;Year|==|2020"}
+{"key": "2245dcba253e06b46778048e91f835dd3a1bc65be1af8942e123b7f77bb381ae", "text": "AND|USD Value|between|1500,3000"}
+{"key": "2691367d86cd62ecb0e1cd9d822f5db778fee1169a2cca5b04faa5e541a707bd", "text": "AND|USD Value|>=|8000"}
+{"key": "129445c6209cb276f661051b515681bd43f7376a97aef31721c89f5efaf8b328", "text": "AND|USD Value|>=|15000;Year|==|2024"}
+{"key": "b345eb5584984a6adc0afac77cd86e12a5aabe3ae56496f84c12c5b6731edd3b", "text": "CLARIFY|usual amount threshold"}
+{"key": "6d33951f3627d124dded46d970e557737bb89f629a75c6551d5665dbc9ec2e0b", "text": "CLARIFY|amount threshold"}
+{"key": "17321a67d20650c0116a5106ca5bfe55901ed86bb32b24c1c3e0fafab72c316a", "text": "AND|USD Value|>|13000;Hour|==|11"}
+{"key": "eb6cf67ec0143d7229a291a0b9c94407a05d76ea98b7e81a65335071b909dbb7", "text": "AND|USD Value|>=|8000;Year|==|2022"}
+{"key": "94423ba4f6df74ad6af1bf667ff1bd37e6941446febcbb32ff19cc6e673a361f", "text": "AND|USD Value|>=|3000;Year|==|2022"}
+{"key": "ca972e1ab880b7f0c660597ad8a1335020b8a4c6dfec02f372a7640814cd2e9e", "text": "AND|USD Value|>=|50000"}
+{"key": "4901e084a40fce4c24c10819aa54f2ff0da854acc6c39421d06b232b17514f8e", "text": "CLARIFY|amount threshold and time range"}
+{"key": "beb7cb212ca9e79f1d648d45baf87fc35b09272e7b9e3b164a94b31f61e2bad4", "text": "AND|USD Value|between|2000,5000"}
+{"key": "95c749ea225dbd01a8212a1883ec8903dfe056264e8cdd311f930d5b97d8de86", "text": "AND|USD Value|>=|20000"}
+{"key": "91822dc8263bd7fb54a9a69b55cd7f727914322574012e2169553416fafea3e7", "text": "AND|USD Value|between|40000,80000"}
+{"key": "42cbcaa67375d4341e2fad11343a1b43a006e0ff87be74395ca36ee08ee7dd09", "text": "AND|USD Value|between|1000,2000"}
+{"key": "5ebc58936029b4c0b44c771d043b8a88089ffc30e96fca8629f2931554137fff", "text": "AND|USD Value|>|17000;Hour|==|15"}
+{"key": "6b02eebfb83389a891898e39f40dffd727412dcdfd243a80b823de4e777e29f9", "text": "AND|Month|==|6"}
+{"key": "61abc57b9f963d4f8ac56d4dc13a50599140ac7aaf60a8be801317617f27401f", "text": "AND|Year|==|2022"}
+{"key": "f7310680832fc5ced38926107a40d612d7c85698d6a44de041f9b063ea7b3c40", "text": "CLARIFY|specific time range for late-night activity"}
+{"key": "83f5df6e5d75aec343941041d53024a3a31d813a7ee995edff646ff9e5ce99ac", "text": "AND|USD Value|>=|19000;Year|==|2023"}
+{"key": "c54169c1a48c3d617680a38dedb4417c1e0718eff2298966fd1b8faffceec128", "text": "AND|Month|==|1"}
+{"key": "66a38bed61398c6e917827aff56893169f7e89e76d93c371505f894c44314d8b", "text": "AND|USD Value|>|18000;Hour|==|16"}
+{"key": "f3fdd7414c7b8e86886259b08d654824f544e758f17649377d62dec786e94999", "text": "OR|USD Value|>=|5000;Month|==|1"}
+{"key": "4affc3f70a223d88fd30bf27e66f75369412c2b141cdba541a783e12c089f3ab", "text": "AND|USD Value|>=|4000;Year|==|2023"}
+{"key": "9b8c59af39d49ae6e5b7c76827565b0bef2ce77f97d98387afd0cbdbb762fc98", "text": "OR|USD Value|>=|13000;Month|==|9"}
+{"key": "731b9bc4a450a66d5266de6b2ba893554715fa37886e6bf8ddd3bd2d8b8fe9b2", "text": "AND|USD Value|>=|3000"}
+{"key": "fa3cd05381af4e5b73c1bbb3e43ad8b55d521eadd9d913d315e3ccf6adfa6356", "text": "AND|Year|==|2020"}
+{"key": "ffdffd9f9b78bbbe77d94d60e37892f135725a4f8b5af11beb13c156d7d0d7c2", "text": "AND|USD Value|between|12000,24000"}
+{"key": "dd64bb9f4b07248305feb798e3009f59661a993e164a0a0e8561a1ac194bbef3", "text": "AND|USD Value|>=|7000;Year|==|2021"}
+{"key": "752192c1db7d5dca826c083337e7991088881e01f425f41b0d37dc2504f3c6ee", "text": "AND|USD Value|>=|2000"}
+{"key": "67eed6de1ccc4c00ceb120e2a7aab2d0423c8089421dcd91e86cf90a2c61ec56", "text": "AND|USD Value|>|14000;Hour|==|12"}
+{"key": "f5f870f21de66dc9bc3c267ba02b2842fd810e3565f1b017d4c9aff3148fa3ba", "text": "AND|USD Value|>=|4000"}
+{"key": "976239042f4817042d514f85211b29f6447e8dcad3fb5a79c57e63f61e41d9e4", "text": "CLARIFY|odd hours definition and specific recent time range"}
+{"key": "e813edf3f90bfdfa624ace90ddf8fd0bc4943bb4f7cd62479d88c88cd2b14ce9", "text": "AND|USD Value|between|100,500"}
+{"key": "a93fa9397203fbd79a401ee0fc2941d2899ee8ed7f8d4e3f0d8351a575c6c0a7", "text": "AND|USD Value|>|19000;Hour|==|17"}
+{"key": "426276facf18b3e29eabdebe0f11d22789fd25a8f2b36d5f60c160a78b0018e6", "text": "AND|USD Value|>=|30000"}
+{"key": "1d0beaf615b640bd4de0a70dc7dc09bb447aa2ec5d7c56e3d65435a3bbb8f8ed", "text": "AND|Year|==|2022"}
+{"key": "4b1da27086af7386a8c1d7f35bb80b35d85abf2d4793201ba6ba1a5add2ba0a7", "text": "CLARIFY|amount threshold"}
+{"key": "5e66e6b7a4f43b7d2a7d26e40b75a75e36f8b2017997cc8c6c0ee4c8c21c9962", "text": "AND|Month|==|9"}
+{"key": "0416327572f5df6adadd10a0ef8588f4c6c5ced7bbe341cc5470edf07f00ff22", "text": "AND|USD Value|>|10000;Hour|==|8"}
+{"key": "d086a004bc2753f53e11771fdbca43605bb68ca88d8f02e111e8ec01c8966a36", "text": "AND|USD Value|>=|10000"}
+{"key": "c090ab1131035cbc78a0a9fbda41ac9467ebbf7ed1fbde44cb3b3f225e70b16e", "text": "AND|USD Value|>=|9000"}
+{"key": "c4e8c18dcf7c691d1d1a296eeb426ddb7002c1479589f6ff878aad20385a0f14", "text": "AND|USD Value|between|7500,15000"}
+{"key": "fb20a0077cf0ed294cd1f3355080b58e195d5b598b761b79832e06d3149bad7a", "text": "AND|USD Value|between|4000,8000"}
+{"key": "954235e585204afb5100e1591c953582d37194413c58f41e9cc896a9d78134d3", "text": "AND|USD Value|between|5000,10000"}
+{"key": "802c490d2d5a860e4d00c559074f7647cdc471cf3a3dd6a65c0d283d2d4e2973", "text": "AND|USD Value|between|8000,16000"}
+{"key": "e010dabd09c203e218bbaa200b5558001fe19bd45c0629bcec903d8db00dbde7", "text": "AND|USD Value|>=|9000;Year|==|2023"}
+{"key": "cf8012ab87e150da942a3c094b5b93496f9ec2cf05793c875d3efe27650c6a2b", "text": "AND|Month|==|7"}
+{"key": "9415c999e1f20d28680bc7c762fca62568851851af79b8b7cc5bb935dcbaa978", "text": "AND|USD Value|>=|1000"}
+{"key": "79a9f1bc62c05039a89f72dba32c5abbfe912ccd6799db21329da06d404fac19", "text": "AND|USD Value|>|16000;Hour|==|14"}
+{"key": "50a65b2bd54d1439aa4c9b35f08f6412854177a3525ea1bb71c3cc15092c1564", "text": "AND|USD Value|>=|7500"}
+{"key": "353617c5cd2d2764a98d9b54a5af07c62d78c192b0140d0d90e4cccf03e42438", "text": "CLARIFY|amount threshold and time range"}
+{"key": "a3e5ab35d0d5d66cbcf6c08c46ae53dee77519cae4260d312eb7a82476099af3", "text": "CLARIFY|time range"}
+{"key": "c65ca79f84010a832f311ed4194f6ea75b11f21884b1fe0436156c818d6a9c16", "text": "AND|USD Value|>|12000;Hour|==|10"}
+{"key": "81fe4192882e0b37e88b410265d71d68cb4d714f097f34149b943d4846c9b700", "text": "CLARIFY|time range"}
+{"key": "d3ab7e8818625ab09524561ac74e304f2171d967dd6e15f68a52c4900f402231", "text": "AND|USD Value|between|20000,40000"}
+{"key": "a15cf491413faecbb1607570c28c975d7a3f67f7a84143b241553af204bc2c9b", "text": "AND|USD Value|>=|15000"}
+{"key": "fb0236d9804f39422e6a781d550770563f7db8c26cf0a922d8b96f1fbb61645a", "text": "AND|USD Value|between|6000,12000"}
+{"key": "423d24a1d9d5b589653098b9a557a879a52183a9bae6c30aba0bc4d52f8f1e2a", "text": "AND|Year|==|2023"}
+{"key": "b86a16693edd70ed5b6ba5feeecaaccd66e19e89c864fd8320cb6f629c13b64b", "text": "AND|USD Value|between|3000,6000"}
+{"key": "557f516696ee04da52e68fd72fffef3f749c486e60b22ff380c5a969025672b8", "text": "AND|Year|==|2024"}
+{"key": "430e787b108d7f184ccbdb90a38b90d092517f69bfae373f727ff3eca5e5d20f", "text": "AND|USD Value|>=|20000;Year|==|2024"}
+{"key": "9eb6aa70da69872bde97e8128ffb0c23f6a853f18a19b73177b936d06fda1d6d", "text": "AND|USD Value|>=|2500"}
+{"key": "151dc720df3e9b391bd1e7c708c63e4c0eadc232a60745abbbe26cc40399c6d9", "text": "AND|USD Value|>|15000;Hour|==|13"}
+{"key": "25fbe16a36807c37177960b9eae6adb80ea520b80fa30eda590641983ccd9762", "text": "AND|Month|==|3"}
+{"key": "6bd91295d8fa72892c5364aa0f40e48c0d9a520f03768a7e975a1df4e5571cb9", "text": "AND|Month|==|5"}
+{"key": "80eaebc60368e828c03f65a7aa20f36864132a6544e5c77377776151b2e4ab87", "text": "AND|Month|==|2"}
+{"key": "101437d3012ec96a40cf0099b8b5dc83a91ef4d5515bda0fe9d17d8efa2c0221", "text": "AND|USD Value|between|25000,50000"}
+{"key": "6bb624ade5d484319167f2472d40fd8f393d217113e45e90fee7c48be9fa0e20", "text": "OR|USD Value|>=|7000;Month|==|3"}
+{"key": "88b5a55e56a4c9845ea52e2cb38aac5ce987749776d858866ecfe903b18917e7", "text": "AND|USD Value|>=|13000;Year|==|2022"}
+{"key": "1ec1f7e58d6a83079c0cde0da1eec713e49aeb0400d61ff1757ff1f2a4f918be", "text": "AND|Year|==|2021"}
+{"key": "9cf014ff331d57e8f89b5ae52c5ecfafd14968aa7069278584d4fdaa05d071ee", "text": "OR|USD Value|>=|10000;Month|==|6"}
+{"key": "2d03d5839033c3b1c1733c486580132e4cec3a40f75e98588ae5e6fc38386009", "text": "AND|USD Value|>=|500"}
+{"key": "488a2555b1ef9606a11db22f985edcb5df4c97d4d81e350a1c06074d666bbf4e", "text": "AND|Year|==|2023"}
+{"key": "e69a817d8e781311f9d66ba6bad2a6c308bcbbb0413b51b7c803cea3f3963d81", "text": "CLARIFY|frequency threshold and time period"}
+{"key": "b0c08ae8e19515debfedc861b3aa20bad97bf6ae77c7ff087df5dddea2a9827f", "text": "AND|Month|==|10"}
+{"key": "a5505d033a91577f779c4bac0c8ade25b57cecaad2bdbd7686aca43dfed044f7", "text": "CLARIFY|amount threshold"}
+{"key": "9dedc6f4bccd67594efb501be14dee2fcdcfa06e2656503cff10270104b8372b", "text": "AND|Year|==|2024"}
+{"key": "9b5563f23fb9d5a9f7bff8a7cdb816eface0ae42d6dcb94d34436889f4933705", "text": "CLARIFY|amount threshold and time range"}
+{"key": "dab87e74ef956c6301d3a9a3044a1d5862c15f721670f21f971268df49cd511d", "text": "AND|USD Value|>=|6000"}
+{"key": "6779753fe01bf2d825b2afd37343c2108b22e855940b7b5d41a624514921200b", "text": "OR|USD Value|>=|8000;Month|==|4"}
+{"key": "0c8db103f085204a38808de562bb2637dd42d59f8938ee9b833e201cefa6693e", "text": "AND|USD Value|>=|5000;Year|==|2024"}
+{"key": "2cbe44151f1dac2b91e1654b210f0af0085d0cbac5218953cfb7b3ceb119574c", "text": "AND|USD Value|>=|12000;Year|==|2021"}
+{"key": "2bd57b29e8467f7b07ee16c5f2b1577e0e871a29c5a0ac2d5b4cf53444cb8cfe", "text": "AND|USD Value|>=|5000"}
+{"key": "166f582d18d0b7ac9f332c115f8404cbdefefc7bf4d48f133830fd72f11a82b4", "text": "AND|USD Value|>=|14000;Year|==|2023"}
+{"key": "42727e69ea48eb488176425174e8cc1acd9f72a284a9014a386105889f773488", "text": "AND|USD Value|between|500,1000"}
+{"key": "e3d3e6cac6715143ac80c8285feb802a83ba8b1e457e55e32d524c53570dfb28", "text": "CLARIFY|amount threshold and time range"}
+{"key": "6daa207fbcba25aa1df6c2b6f63e960543a78dd0138bf49f9497e05ca5dd824f", "text": "AND|Month|==|8"}
+{"key": "bd75e1adbcdcdf91fc8dbd4831d664bb19a0559eb568a6eea20aa8ff2b8e6b71", "text": "CLARIFY|suspicious criteria amount and time range"}
+{"key": "a6abde3b11a05dedb4f9aa1905852300d8d48bc06ef79d392b12332a073f7e13", "text": "OR|USD Value|>=|9000;Month|==|5"}
+{"key": "6553e7672caecfae7347819bbe13cb98d249b4cd92fa2386bcd985d9747dc366", "text": "OR|USD Value|>=|6000;Month|==|2"}
+{"key": "423b0432d1245df1887d09086fe598b39ab7e0443638cd81be81b92b5d7c6db7", "text": "AND|USD Value|>=|25000"}
+{"key": "0432f2381ba397dbe7346360f18d6969bb62007dbd55ad5bd6b49dade3cb4f01", "text": "AND|Year|==|2021"}
+{"key": "4ad49b4fbf6c8daae95dc368d10c59bb79192552d7544aefb3318ec43cc78695", "text": "OR|USD Value|>=|14000;Month|==|10"}
+{"key": "660b0c6ff4c551a691ccee234c2b3d04979e935c9049fd5276259e0d89f08ed5", "text": "AND|USD Value|>=|10000;Year|==|2024"}
+{"key": "dc25d16147d0ab423f8bb5bb02da5da80e508918a60ad1b418f25001ce9077ae", "text": "AND|USD Value|>|11000;Hour|==|9"}
+{"key": "1121c5dd0466caaf78a6b169a0a1310b1748dab31ff741cb775dab5d4f556ac8", "text": "AND|USD Value|>=|12000"}
+{"key": "4b8739042a0bdc1e8d5472bd1329c8711daa15bce4afa28b67cb425e0dad9e42", "text": "CLARIFY|amount threshold and specific month"}
+{"key": "b15df5839731d29e9f82019715f4eaf51b3c4ee220599fa3f12ec1aa53ec6fc5", "text": "AND|USD Value|between|30000,60000"}
+{"key": "51b45e0af3d74d226efd5fe941ebed5d9ebecd084e8f64dc722038c8080065df", "text": "AND|Month|==|4"}
+{"key": "e3f06a9fab3558749ed325ecffdfc7987118b4e6ec067f2a0a67d020fdce0301", "text": "AND|USD Value|>=|40000"}
+{"key": "ea812b6e5be73e202a04d4b74ecae4b4cd25aaf9a85c59d764a4f9ad9e5986f5", "text": "AND|USD Value|between|75000,150000"}
+{"key": "71b0563fd9f8f4069a0f24634f019e5af48a158463951af598426071b15f3e1d", "text": "OR|USD Value|>=|12000;Month|==|8"}
+{"key": "110fd63987562cb8f1d92367a93338d9ee122609d78c90cb189c973141249298", "text": "AND|USD Value|between|10000,20000"}
+{"key": "0eec8fe5260a6a1d720b68582db9c519a5086524a8328f4f15208bba031c6e77", "text": "AND|USD Value|>=|1000;Year|==|2020"}
+{"key": "d193bdc872aed9af238513aade3c2cdb58f5afabeaa475a05bd2697892ab4bc6", "text": "AND|USD Value|>=|2000;Year|==|2021"}
+{"key": "a7640dc857266504f1b42eb82c96ccdede941a067e721840a77c7b2bd2953d86", "text": "AND|USD Value|>=|11000;Year|==|2020"}
+{"key": "e484e8907d722628a6f94499233868a1b51afeb08d56e81a87277242b1aa99de", "text": "AND|USD Value|between|50000,100000"}
+{"key": "ba3ca93b75028a241be70de2c0bb80d7a00852254801c8d2e0b545767d2a55df", "text": "CLARIFY|amount threshold"}

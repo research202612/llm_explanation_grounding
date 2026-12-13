@@ -1,0 +1,89 @@
+{
+  "RUN_MODE": "FULL",
+  "MOCK_LLM": false,
+  "USE_SYNTHETIC_DATA": false,
+  "DATA_PATH": "/content/drive/MyDrive/Colab Notebooks/Data/BTC/ETH MixingTornadoCash DF.csv",
+  "OUTPUT_DIR": "/content/drive/MyDrive/Colab Notebooks/Results/Pipeline_Rerun",
+  "GENERATORS": {
+    "Qwen3-235B": "qwen/qwen3-235b-a22b-2507",
+    "Gemini-3.5-Flash-Lite": "google/gemini-3.5-flash-lite"
+  },
+  "JUDGES": {
+    "Llama-3.3-70B": "meta-llama/llama-3.3-70b-instruct",
+    "Mistral-Large-3": "mistralai/mistral-large-2512"
+  },
+  "PRIMARY_GENERATOR": "Qwen3-235B",
+  "PRIMARY_JUDGE": "Llama-3.3-70B",
+  "SECOND_JUDGE": "Mistral-Large-3",
+  "JUDGE2_INDEPENDENT": false,
+  "RULE_MODELS": {
+    "Qwen3-235B": "qwen/qwen3-235b-a22b-2507",
+    "Gemini-3.5-Flash-Lite": "google/gemini-3.5-flash-lite"
+  },
+  "GEN_TEMPERATURE": 0.2,
+  "JUDGE_TEMPERATURE": 0.0,
+  "REFINE_TEMPERATURE": 0.0,
+  "PROVIDER_ROUTING": null,
+  "WORKERS": 8,
+  "MAX_RETRIES": 6,
+  "SEEDS": [
+    42,
+    52,
+    62
+  ],
+  "CASE_SEED": 42,
+  "ORDER_SEED": 20261210,
+  "N_CASES": 200,
+  "RQ2_REPS": 5,
+  "RQ3_REPS": 1,
+  "RQ4_REPS": 5,
+  "RQ5_REPS": 10,
+  "RQ5_N_CASES": 100,
+  "RQ1_SUBSAMPLE": null,
+  "TOP_K_EVIDENCE": 5,
+  "RQ1_MODELS": [
+    "LogisticRegression",
+    "RandomForest",
+    "XGBoost",
+    "LightGBM"
+  ],
+  "DETECTOR_SELECTION": "AUTO",
+  "EVIDENCE_EXPERIMENT": "E2",
+  "RUN_SUPPLEMENTARY_PROTOCOLS": true,
+  "RQ5_CONDITIONS": [
+    "Standard",
+    "Ambiguous",
+    "Adversarial",
+    "Adversarial_Strong"
+  ],
+  "HUMAN_N_FLAGGED": 60,
+  "HUMAN_N_SUPPORTED": 90,
+  "HUMAN_ANNOTATORS": [
+    "A",
+    "B"
+  ],
+  "HUMAN_STABILITY_N_SETS": 30,
+  "HUMAN_STABILITY_SHOW": 5,
+  "HUMAN_STABILITY_CONDITIONS": [
+    "Standard",
+    "Ambiguous"
+  ],
+  "STAGE_TIMES": [
+    {
+      "stage": "RQ1 detectors",
+      "seconds": 629.2,
+      "n_jobs": 15
+    }
+  ],
+  "DATE_COL": "Date",
+  "LABEL_COL": "label",
+  "RQ1_CKPT": "/content/drive/MyDrive/Colab Notebooks/Results/Pipeline_Rerun/rq1/rq1_checkpoint.jsonl",
+  "SELECTED_MODEL": "LightGBM",
+  "EVIDENCE_TIMING": {
+    "detector": "LightGBM",
+    "shap_total_sec": 1.237950058000024,
+    "n_cases": 200,
+    "shap_ms_per_case": 6.18975029000012,
+    "detector_ms_per_transaction_median": 1.1318159999973432
+  }
+}
