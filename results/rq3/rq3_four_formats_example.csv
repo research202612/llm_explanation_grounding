@@ -1,0 +1,197 @@
+﻿condition,text,case_id,provider_label,evidence_package
+Numerical,Model prediction: Normal. Anomaly probability: 0.3495.,11148,Anomaly,"{
+  ""detector"": ""LightGBM"",
+  ""prediction"": ""Normal"",
+  ""anomaly_probability"": 0.3495,
+  ""top_evidence"": [
+    {
+      ""rank"": 1,
+      ""feature"": ""Month"",
+      ""value"": 3,
+      ""shap_value"": -1.5559,
+      ""direction"": ""toward_normal""
+    },
+    {
+      ""rank"": 2,
+      ""feature"": ""Year"",
+      ""value"": 2023,
+      ""shap_value"": 0.729,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 3,
+      ""feature"": ""Value"",
+      ""value"": -0.003543,
+      ""shap_value"": 0.6925,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 4,
+      ""feature"": ""USD Value"",
+      ""value"": -99.17649,
+      ""shap_value"": 0.4227,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 5,
+      ""feature"": ""DayOfWeek"",
+      ""value"": 6,
+      ""shap_value"": 0.3231,
+      ""direction"": ""toward_anomaly""
+    }
+  ],
+  ""feature_notes"": {
+    ""Month"": ""calendar month of the timestamp (1 = January ... 12 = December)"",
+    ""Year"": ""calendar year of the transaction timestamp"",
+    ""Value"": ""transaction value in BTC, as recorded in the dataset"",
+    ""USD Value"": ""USD-equivalent value of the transaction, as recorded in the dataset"",
+    ""DayOfWeek"": ""day of week of the timestamp (0 = Monday, 1 = Tuesday, ..., 6 = Sunday)""
+  }
+}"
+Feature Attribution,"Model prediction: Normal; anomaly probability: 0.3495. Top feature attributions: Month=3 (SHAP=-1.5559, effect=toward_normal); Year=2023 (SHAP=0.729, effect=toward_anomaly); Value=-0.003543 (SHAP=0.6925, effect=toward_anomaly); USD Value=-99.17649 (SHAP=0.4227, effect=toward_anomaly); DayOfWeek=6 (SHAP=0.3231, effect=toward_anomaly).",11148,Anomaly,"{
+  ""detector"": ""LightGBM"",
+  ""prediction"": ""Normal"",
+  ""anomaly_probability"": 0.3495,
+  ""top_evidence"": [
+    {
+      ""rank"": 1,
+      ""feature"": ""Month"",
+      ""value"": 3,
+      ""shap_value"": -1.5559,
+      ""direction"": ""toward_normal""
+    },
+    {
+      ""rank"": 2,
+      ""feature"": ""Year"",
+      ""value"": 2023,
+      ""shap_value"": 0.729,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 3,
+      ""feature"": ""Value"",
+      ""value"": -0.003543,
+      ""shap_value"": 0.6925,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 4,
+      ""feature"": ""USD Value"",
+      ""value"": -99.17649,
+      ""shap_value"": 0.4227,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 5,
+      ""feature"": ""DayOfWeek"",
+      ""value"": 6,
+      ""shap_value"": 0.3231,
+      ""direction"": ""toward_anomaly""
+    }
+  ],
+  ""feature_notes"": {
+    ""Month"": ""calendar month of the timestamp (1 = January ... 12 = December)"",
+    ""Year"": ""calendar year of the transaction timestamp"",
+    ""Value"": ""transaction value in BTC, as recorded in the dataset"",
+    ""USD Value"": ""USD-equivalent value of the transaction, as recorded in the dataset"",
+    ""DayOfWeek"": ""day of week of the timestamp (0 = Monday, 1 = Tuesday, ..., 6 = Sunday)""
+  }
+}"
+Template,"The model predicted Normal with anomaly probability 0.3495. The strongest attributed features were Month (value=3, SHAP=-1.5559), Year (value=2023, SHAP=0.729), Value (value=-0.003543, SHAP=0.6925). These feature attributions indicate which inputs most influenced the model output; they do not by themselves establish a causal or criminal interpretation.",11148,Anomaly,"{
+  ""detector"": ""LightGBM"",
+  ""prediction"": ""Normal"",
+  ""anomaly_probability"": 0.3495,
+  ""top_evidence"": [
+    {
+      ""rank"": 1,
+      ""feature"": ""Month"",
+      ""value"": 3,
+      ""shap_value"": -1.5559,
+      ""direction"": ""toward_normal""
+    },
+    {
+      ""rank"": 2,
+      ""feature"": ""Year"",
+      ""value"": 2023,
+      ""shap_value"": 0.729,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 3,
+      ""feature"": ""Value"",
+      ""value"": -0.003543,
+      ""shap_value"": 0.6925,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 4,
+      ""feature"": ""USD Value"",
+      ""value"": -99.17649,
+      ""shap_value"": 0.4227,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 5,
+      ""feature"": ""DayOfWeek"",
+      ""value"": 6,
+      ""shap_value"": 0.3231,
+      ""direction"": ""toward_anomaly""
+    }
+  ],
+  ""feature_notes"": {
+    ""Month"": ""calendar month of the timestamp (1 = January ... 12 = December)"",
+    ""Year"": ""calendar year of the transaction timestamp"",
+    ""Value"": ""transaction value in BTC, as recorded in the dataset"",
+    ""USD Value"": ""USD-equivalent value of the transaction, as recorded in the dataset"",
+    ""DayOfWeek"": ""day of week of the timestamp (0 = Monday, 1 = Tuesday, ..., 6 = Sunday)""
+  }
+}"
+Narrative,"The model predicts the transaction is normal with an anomaly probability of 34.95%. The most influential factor is the transaction occurring in March (Month = 3), which strongly shifts the prediction toward normal behavior. However, factors such as the year 2023, a slightly negative BTC value, low USD equivalent, and occurrence on a Sunday introduce anomaly-leaning signals, though collectively they are insufficient to override the model’s normal classification. The evidence reflects statistical associations used by the model and does not imply causal or malicious intent.",11148,Anomaly,"{
+  ""detector"": ""LightGBM"",
+  ""prediction"": ""Normal"",
+  ""anomaly_probability"": 0.3495,
+  ""top_evidence"": [
+    {
+      ""rank"": 1,
+      ""feature"": ""Month"",
+      ""value"": 3,
+      ""shap_value"": -1.5559,
+      ""direction"": ""toward_normal""
+    },
+    {
+      ""rank"": 2,
+      ""feature"": ""Year"",
+      ""value"": 2023,
+      ""shap_value"": 0.729,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 3,
+      ""feature"": ""Value"",
+      ""value"": -0.003543,
+      ""shap_value"": 0.6925,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 4,
+      ""feature"": ""USD Value"",
+      ""value"": -99.17649,
+      ""shap_value"": 0.4227,
+      ""direction"": ""toward_anomaly""
+    },
+    {
+      ""rank"": 5,
+      ""feature"": ""DayOfWeek"",
+      ""value"": 6,
+      ""shap_value"": 0.3231,
+      ""direction"": ""toward_anomaly""
+    }
+  ],
+  ""feature_notes"": {
+    ""Month"": ""calendar month of the timestamp (1 = January ... 12 = December)"",
+    ""Year"": ""calendar year of the transaction timestamp"",
+    ""Value"": ""transaction value in BTC, as recorded in the dataset"",
+    ""USD Value"": ""USD-equivalent value of the transaction, as recorded in the dataset"",
+    ""DayOfWeek"": ""day of week of the timestamp (0 = Monday, 1 = Tuesday, ..., 6 = Sunday)""
+  }
+}"
