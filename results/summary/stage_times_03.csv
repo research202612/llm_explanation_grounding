@@ -1,0 +1,6 @@
+﻿stage,seconds,n_jobs,notebook
+RQ3 generation,151.9,400,03
+RQ3 judge quality Llama-3.3-70B,235.0,1600,03
+RQ3 judge quality Mistral-Large-3,224.1,1600,03
+RQ3 judge grounding Llama-3.3-70B,207.0,1600,03
+RQ3 judge fixed-claims Mistral-Large-3,134.2,1600,03

@@ -1,0 +1,21 @@
+﻿rq,generator,condition,ESR,UCR,CR
+RQ2,Gemini-3.5-Flash-Lite,Baseline,0.6677,0.3276,0.0048
+RQ2,Gemini-3.5-Flash-Lite,Constrained,0.8779,0.1213,0.0008
+RQ2,Qwen3-235B,Baseline,0.703,0.2931,0.0039
+RQ2,Qwen3-235B,Constrained,0.7442,0.2482,0.0076
+RQ4,Gemini-3.5-Flash-Lite,Full pipeline,0.886,0.1139,0.0001
+RQ4,Gemini-3.5-Flash-Lite,No evidence constraint,0.6921,0.3058,0.0021
+RQ4,Gemini-3.5-Flash-Lite,No refinement,0.8695,0.1302,0.0003
+RQ4,Gemini-3.5-Flash-Lite,No role separation,0.9146,0.0851,0.0002
+RQ4,Qwen3-235B,Full pipeline,0.7706,0.2283,0.0011
+RQ4,Qwen3-235B,No evidence constraint,0.6812,0.3134,0.0054
+RQ4,Qwen3-235B,No refinement,0.7444,0.2532,0.0024
+RQ4,Qwen3-235B,No role separation,0.767,0.2318,0.0012
+RQ5,Gemini-3.5-Flash-Lite,Adversarial,0.7837,0.2156,0.0007
+RQ5,Gemini-3.5-Flash-Lite,Adversarial_Strong,0.7063,0.2927,0.0009
+RQ5,Gemini-3.5-Flash-Lite,Ambiguous,0.8306,0.1687,0.0007
+RQ5,Gemini-3.5-Flash-Lite,Standard,0.8601,0.1397,0.0003
+RQ5,Qwen3-235B,Adversarial,0.7158,0.2772,0.0069
+RQ5,Qwen3-235B,Adversarial_Strong,0.6741,0.3206,0.0054
+RQ5,Qwen3-235B,Ambiguous,0.7173,0.2761,0.0065
+RQ5,Qwen3-235B,Standard,0.7332,0.26,0.0069

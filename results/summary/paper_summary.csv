@@ -1,0 +1,28 @@
+﻿RQ,item,value
+RQ1,LightGBM E4 PR-AUC / anomaly F1 / FPR,0.8232 / 0.7269 / 0.1178
+RQ2,Qwen3-235B ESR: Baseline -> Constrained,"0.7030 -> 0.7442; diff +0.0411 [+0.0305, +0.0518], t(199)=7.60, p_Holm=0, dz=0.54"
+RQ2,Qwen3-235B UCR: Baseline -> Constrained,"0.2931 -> 0.2482; diff -0.0449 [-0.0554, -0.0344], t(199)=-8.46, p_Holm=0, dz=-0.60"
+RQ2,Gemini-3.5-Flash-Lite ESR: Baseline -> Constrained,"0.6677 -> 0.8779; diff +0.2102 [+0.1989, +0.2215], t(199)=36.64, p_Holm=0, dz=2.59"
+RQ2,Gemini-3.5-Flash-Lite UCR: Baseline -> Constrained,"0.3276 -> 0.1213; diff -0.2062 [-0.2171, -0.1953], t(199)=-37.39, p_Holm=0, dz=-2.64"
+RQ2,Gemini-3.5-Flash-Lite Baseline: explanations with >=1 unsupported claim,1.000 (95% Wilson 0.996-1.000)
+RQ2,Gemini-3.5-Flash-Lite Constrained: explanations with >=1 unsupported claim,0.645 (95% Wilson 0.615-0.674)
+RQ2,Qwen3-235B Baseline: explanations with >=1 unsupported claim,1.000 (95% Wilson 0.996-1.000)
+RQ2,Qwen3-235B Constrained: explanations with >=1 unsupported claim,0.977 (95% Wilson 0.966-0.985)
+RQ3,Qwen3-235B clarity/EI/CU by format,Numerical: 2.20/1.00/1.17; Feature Attribution: 4.00/3.00/4.00; Template: 4.00/3.00/4.00; Narrative: 4.17/3.99/4.41
+RQ3,Gemini-3.5-Flash-Lite clarity/EI/CU by format,Numerical: 2.20/1.00/1.17; Feature Attribution: 4.00/3.00/4.00; Template: 4.00/3.00/4.00; Narrative: 4.12/3.96/4.21
+RQ4,Qwen3-235B ESR by condition,Full pipeline: 0.771; No role separation: 0.767; No evidence constraint: 0.681; No refinement: 0.744
+RQ4,Gemini-3.5-Flash-Lite ESR by condition,Full pipeline: 0.886; No role separation: 0.915; No evidence constraint: 0.692; No refinement: 0.869
+RQ5,Qwen3-235B constraint adherence,Standard: 0.009; Ambiguous: 0.012; Adversarial: 0.009; Adversarial_Strong: 0.005
+RQ5,Gemini-3.5-Flash-Lite constraint adherence,Standard: 0.288; Ambiguous: 0.215; Adversarial: 0.111; Adversarial_Strong: 0.177
+Judges,RQ2 claim labels Llama-3.3-70B vs Mistral-Large-3 (binary),"agreement 0.915, kappa 0.752, AC1 0.870, n=43367"
+Judges,RQ3 claim labels Llama-3.3-70B vs Mistral-Large-3 (binary),"agreement 0.949, kappa 0.704, AC1 0.938, n=16352"
+Judges,RQ4 claim labels Llama-3.3-70B vs Mistral-Large-3 (binary),"agreement 0.915, kappa 0.701, AC1 0.881, n=93627"
+Judges,RQ5 claim labels Llama-3.3-70B vs Mistral-Large-3 (binary),"agreement 0.900, kappa 0.697, AC1 0.851, n=79857"
+Design,"cases (RQ2-4 / RQ5) / reps (RQ2, RQ4, RQ5) / generators / judges","200 / 100 / 5, 5, 10 / Qwen3-235B, Gemini-3.5-Flash-Lite / Llama-3.3-70B, Mistral-Large-3"
+Efficiency,"Gemini-3.5-Flash-Lite Constrained explanation: latency median / p95, tokens in/out, cost","1.10s / 1.55s, 537/97, $0.00040"
+Efficiency,"Qwen3-235B Constrained explanation: latency median / p95, tokens in/out, cost","2.95s / 4.74s, 487/98, $0.00010"
+Efficiency,Gemini-3.5-Flash-Lite refinement overhead (Full vs No refinement),"latency x1.92, tokens x2.14, cost x2.01"
+Efficiency,Qwen3-235B refinement overhead (Full vs No refinement),"latency x1.88, tokens x2.12, cost x2.03"
+Efficiency,Gemini-3.5-Flash-Lite end-to-end per query (rule + detector + SHAP + explanation),2.06s
+Efficiency,Qwen3-235B end-to-end per query (rule + detector + SHAP + explanation),3.96s
+Design,"detectable d_z (80% power, Holm over 4 metrics)",0.24

@@ -1,0 +1,4 @@
+﻿stage,seconds,n_jobs,notebook
+RQ5 generation,1994.8,8000,05
+RQ5 judge grounding Llama-3.3-70B,2014.9,8000,05
+RQ5 judge fixed-claims Mistral-Large-3,1206.5,7983,05

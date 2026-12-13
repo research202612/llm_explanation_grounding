@@ -1,0 +1,5 @@
+﻿stage,seconds,n_jobs,notebook
+RQ2 judge grounding Llama-3.3-70B,2.1,4000,02
+RQ2 judge grounding Llama-3.3-70B,1.4,4000,02
+RQ2 judge grounding Llama-3.3-70B,0.9,4000,02
+RQ2 judge fixed-claims Mistral-Large-3,495.5,4000,02

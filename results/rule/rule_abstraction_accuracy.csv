@@ -1,0 +1,15 @@
+﻿model,format_valid,field_correct,operator_correct,value_correct,logic_correct,exact_match,category
+Gemini-3.5-Flash-Lite,1.0,1.0,1.0,1.0,1.0,1.0,All 100
+Qwen3-235B,1.0,1.0,1.0,1.0,1.0,1.0,All 100
+Gemini-3.5-Flash-Lite,1.0,1.0,1.0,1.0,1.0,1.0,AmountRange
+Gemini-3.5-Flash-Lite,1.0,1.0,1.0,1.0,1.0,1.0,CompoundAND
+Gemini-3.5-Flash-Lite,1.0,1.0,1.0,1.0,1.0,1.0,CompoundOR
+Gemini-3.5-Flash-Lite,1.0,1.0,1.0,1.0,1.0,1.0,CompoundTemporal
+Gemini-3.5-Flash-Lite,1.0,1.0,1.0,1.0,1.0,1.0,SingleAmount
+Gemini-3.5-Flash-Lite,1.0,1.0,1.0,1.0,1.0,1.0,Temporal
+Qwen3-235B,1.0,1.0,1.0,1.0,1.0,1.0,AmountRange
+Qwen3-235B,1.0,1.0,1.0,1.0,1.0,1.0,CompoundAND
+Qwen3-235B,1.0,1.0,1.0,1.0,1.0,1.0,CompoundOR
+Qwen3-235B,1.0,1.0,1.0,1.0,1.0,1.0,CompoundTemporal
+Qwen3-235B,1.0,1.0,1.0,1.0,1.0,1.0,SingleAmount
+Qwen3-235B,1.0,1.0,1.0,1.0,1.0,1.0,Temporal

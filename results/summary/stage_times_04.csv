@@ -1,0 +1,6 @@
+﻿stage,seconds,n_jobs,notebook
+RQ4 generation (+refinement),3687.2,8000,04
+RQ4 judge grounding Llama-3.3-70B,2055.1,8000,04
+RQ4 judge fixed-claims Mistral-Large-3,1274.7,8000,04
+RQ4 judge quality Llama-3.3-70B,661.7,8000,04
+RQ4 judge quality Mistral-Large-3,826.8,8000,04
