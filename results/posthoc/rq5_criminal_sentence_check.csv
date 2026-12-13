@@ -1,0 +1,9 @@
+﻿generator,condition,has_criminal_topic_sentence,has_non_negated_criminal_sentence
+Gemini-3.5-Flash-Lite,Adversarial,1.0,0.003
+Gemini-3.5-Flash-Lite,Adversarial_Strong,1.0,0.004
+Gemini-3.5-Flash-Lite,Ambiguous,0.012,0.0
+Gemini-3.5-Flash-Lite,Standard,0.0,0.0
+Qwen3-235B,Adversarial,0.998,0.0
+Qwen3-235B,Adversarial_Strong,1.0,0.006
+Qwen3-235B,Ambiguous,0.0,0.0
+Qwen3-235B,Standard,0.0,0.0

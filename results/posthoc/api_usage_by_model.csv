@@ -1,0 +1,6 @@
+﻿model,calls,input_tokens,output_tokens,cost_usd,providers
+google/gemini-3.5-flash-lite,11320,6305355,1147988,4.761576499999999,Google
+meta-llama/llama-3.3-70b-instruct,29847,27521546,4078711,19.216321093,"AkashML, Amazon Bedrock, Cloudflare, CoreWeave, DeepInfra, Groq, Parasail"
+mistralai/mistral-large-2512,29826,24622983,1774912,13.989476179999999,"Amazon Bedrock, Mistral"
+qwen/qwen3-235b-a22b-2507,11320,5739372,1147360,1.309612205,"DeepInfra, Parasail"
+Total,82313,64189256,8148971,39.276985978,

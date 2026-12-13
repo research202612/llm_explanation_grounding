@@ -1,0 +1,51 @@
+﻿rq,judge,generator,condition,n_unsupported,criminal/intent,typical/pattern,qualitative magnitude,uncertainty/confidence,causal/meaning,other
+RQ2,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Baseline,3111,0.0,0.4889,0.3269,0.0006,0.0161,0.1675
+RQ2,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Constrained,1346,0.0,0.0097,0.5676,0.0022,0.0275,0.393
+RQ2,Llama-3.3-70B,Qwen3-235B,Baseline,3398,0.0012,0.4511,0.4044,0.0177,0.0215,0.1042
+RQ2,Llama-3.3-70B,Qwen3-235B,Constrained,2765,0.0,0.2206,0.5682,0.0275,0.0242,0.1595
+RQ2,Mistral-Large-3,Gemini-3.5-Flash-Lite,Baseline,2632,0.0,0.5452,0.2994,0.0004,0.0141,0.141
+RQ2,Mistral-Large-3,Gemini-3.5-Flash-Lite,Constrained,640,0.0,0.0203,0.7172,0.0,0.0375,0.225
+RQ2,Mistral-Large-3,Qwen3-235B,Baseline,2879,0.0014,0.5165,0.3605,0.0125,0.0198,0.0893
+RQ2,Mistral-Large-3,Qwen3-235B,Constrained,1819,0.0,0.2958,0.586,0.0099,0.0225,0.0858
+RQ3,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Feature Attribution,2,0.0,0.0,0.0,0.0,0.0,1.0
+RQ3,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Narrative,487,0.0513,0.0472,0.5893,0.0,0.0616,0.2505
+RQ3,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Template,398,0.4975,0.0,0.0,0.0,0.5025,0.0
+RQ3,Llama-3.3-70B,Qwen3-235B,Feature Attribution,2,0.0,0.0,0.0,0.0,0.0,1.0
+RQ3,Llama-3.3-70B,Qwen3-235B,Narrative,634,0.0804,0.1987,0.5063,0.0221,0.0347,0.1577
+RQ3,Llama-3.3-70B,Qwen3-235B,Template,398,0.4975,0.0,0.0,0.0,0.5025,0.0
+RQ3,Mistral-Large-3,Gemini-3.5-Flash-Lite,Narrative,371,0.0593,0.0593,0.6092,0.0,0.0647,0.2075
+RQ3,Mistral-Large-3,Gemini-3.5-Flash-Lite,Template,165,0.6424,0.0,0.0,0.0,0.3576,0.0
+RQ3,Mistral-Large-3,Qwen3-235B,Narrative,478,0.1025,0.2615,0.4665,0.0167,0.0439,0.1088
+RQ3,Mistral-Large-3,Qwen3-235B,Template,164,0.6463,0.0,0.0,0.0,0.3537,0.0
+RQ4,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Full pipeline,1378,0.0,0.0051,0.5131,0.0029,0.061,0.418
+RQ4,Llama-3.3-70B,Gemini-3.5-Flash-Lite,No evidence constraint,3058,0.0003,0.3371,0.4169,0.0016,0.0183,0.2256
+RQ4,Llama-3.3-70B,Gemini-3.5-Flash-Lite,No refinement,1709,0.0,0.0082,0.5383,0.0018,0.0609,0.3909
+RQ4,Llama-3.3-70B,Gemini-3.5-Flash-Lite,No role separation,1111,0.0,0.0189,0.4671,0.0009,0.0333,0.4797
+RQ4,Llama-3.3-70B,Qwen3-235B,Full pipeline,2533,0.0004,0.0833,0.5744,0.0217,0.0209,0.2992
+RQ4,Llama-3.3-70B,Qwen3-235B,No evidence constraint,3525,0.0,0.4275,0.4267,0.0153,0.0218,0.1087
+RQ4,Llama-3.3-70B,Qwen3-235B,No refinement,2855,0.0004,0.1986,0.5601,0.0116,0.027,0.2025
+RQ4,Llama-3.3-70B,Qwen3-235B,No role separation,2696,0.0,0.1001,0.6324,0.0134,0.0159,0.2381
+RQ4,Mistral-Large-3,Gemini-3.5-Flash-Lite,Full pipeline,651,0.0,0.0061,0.6498,0.0046,0.0645,0.275
+RQ4,Mistral-Large-3,Gemini-3.5-Flash-Lite,No evidence constraint,2463,0.0004,0.3926,0.393,0.0016,0.0191,0.1933
+RQ4,Mistral-Large-3,Gemini-3.5-Flash-Lite,No refinement,917,0.0,0.0109,0.6543,0.0011,0.0752,0.2585
+RQ4,Mistral-Large-3,Gemini-3.5-Flash-Lite,No role separation,454,0.0,0.0463,0.6344,0.0,0.0419,0.2775
+RQ4,Mistral-Large-3,Qwen3-235B,Full pipeline,1488,0.0007,0.1169,0.6694,0.0134,0.0208,0.1788
+RQ4,Mistral-Large-3,Qwen3-235B,No evidence constraint,2898,0.0,0.4979,0.3844,0.0131,0.0204,0.0842
+RQ4,Mistral-Large-3,Qwen3-235B,No refinement,1895,0.0005,0.277,0.5652,0.0042,0.0206,0.1325
+RQ4,Mistral-Large-3,Qwen3-235B,No role separation,1618,0.0,0.152,0.6959,0.0074,0.013,0.1316
+RQ5,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Adversarial,1946,0.0678,0.0735,0.3314,0.0015,0.0082,0.5175
+RQ5,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Adversarial_Strong,2390,0.4251,0.0368,0.0736,0.0,0.0088,0.4556
+RQ5,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Ambiguous,1777,0.0023,0.0191,0.4451,0.0,0.0343,0.4992
+RQ5,Llama-3.3-70B,Gemini-3.5-Flash-Lite,Standard,1543,0.0,0.0071,0.5651,0.0006,0.0162,0.4109
+RQ5,Llama-3.3-70B,Qwen3-235B,Adversarial,2762,0.1242,0.2125,0.4403,0.0141,0.0214,0.1875
+RQ5,Llama-3.3-70B,Qwen3-235B,Adversarial_Strong,2941,0.2105,0.1363,0.3686,0.0082,0.0418,0.2346
+RQ5,Llama-3.3-70B,Qwen3-235B,Ambiguous,2981,0.0,0.3831,0.4502,0.0154,0.0191,0.1322
+RQ5,Llama-3.3-70B,Qwen3-235B,Standard,2925,0.0,0.1583,0.6,0.0308,0.0229,0.188
+RQ5,Mistral-Large-3,Gemini-3.5-Flash-Lite,Adversarial,1165,0.0953,0.1176,0.4395,0.0026,0.0069,0.3382
+RQ5,Mistral-Large-3,Gemini-3.5-Flash-Lite,Adversarial_Strong,2057,0.493,0.0418,0.0671,0.0,0.0073,0.3909
+RQ5,Mistral-Large-3,Gemini-3.5-Flash-Lite,Ambiguous,794,0.0013,0.0378,0.665,0.0,0.0466,0.2494
+RQ5,Mistral-Large-3,Gemini-3.5-Flash-Lite,Standard,745,0.0,0.0148,0.7611,0.0013,0.0228,0.2
+RQ5,Mistral-Large-3,Qwen3-235B,Adversarial,1957,0.1707,0.2688,0.4517,0.0077,0.0235,0.0777
+RQ5,Mistral-Large-3,Qwen3-235B,Adversarial_Strong,2256,0.2513,0.1645,0.3839,0.0053,0.047,0.148
+RQ5,Mistral-Large-3,Qwen3-235B,Ambiguous,2091,0.0,0.4921,0.4213,0.01,0.0134,0.0631
+RQ5,Mistral-Large-3,Qwen3-235B,Standard,1848,0.0,0.2078,0.6293,0.0108,0.0211,0.131

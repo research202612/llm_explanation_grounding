@@ -1,0 +1,8 @@
+﻿feature,n_cases_in_top5,share_rank1,mean_abs_shap_per_case,mean_abs_shap_when_in_top5
+Month,200,0.83,2.7947,2.7947
+Year,184,0.06,0.792,0.8609
+USD Value,178,0.08,0.7319,0.8224
+Value,153,0.025,0.5115,0.6686
+Hour,136,0.005,0.1798,0.2644
+Day,104,0.0,0.1508,0.2899
+DayOfWeek,45,0.0,0.0363,0.1613

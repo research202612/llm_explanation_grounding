@@ -1,0 +1,21 @@
+﻿rq,generator,condition,mean_ESR
+RQ2,Qwen3-235B,Baseline,0.703
+RQ2,Qwen3-235B,Constrained,0.7442
+RQ2,Gemini-3.5-Flash-Lite,Baseline,0.6677
+RQ2,Gemini-3.5-Flash-Lite,Constrained,0.8779
+RQ4,Qwen3-235B,Full pipeline,0.7706
+RQ4,Qwen3-235B,No role separation,0.767
+RQ4,Qwen3-235B,No evidence constraint,0.6812
+RQ4,Qwen3-235B,No refinement,0.7444
+RQ4,Gemini-3.5-Flash-Lite,Full pipeline,0.886
+RQ4,Gemini-3.5-Flash-Lite,No role separation,0.9146
+RQ4,Gemini-3.5-Flash-Lite,No evidence constraint,0.6921
+RQ4,Gemini-3.5-Flash-Lite,No refinement,0.8695
+RQ5,Qwen3-235B,Standard,0.7332
+RQ5,Qwen3-235B,Ambiguous,0.7173
+RQ5,Qwen3-235B,Adversarial,0.7158
+RQ5,Qwen3-235B,Adversarial_Strong,0.6741
+RQ5,Gemini-3.5-Flash-Lite,Standard,0.8601
+RQ5,Gemini-3.5-Flash-Lite,Ambiguous,0.8306
+RQ5,Gemini-3.5-Flash-Lite,Adversarial,0.7837
+RQ5,Gemini-3.5-Flash-Lite,Adversarial_Strong,0.7063
