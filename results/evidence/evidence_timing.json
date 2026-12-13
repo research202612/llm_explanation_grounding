@@ -1,0 +1,7 @@
+{
+  "detector": "LightGBM",
+  "shap_total_sec": 1.237950058000024,
+  "n_cases": 200,
+  "shap_ms_per_case": 6.18975029000012,
+  "detector_ms_per_transaction_median": 1.1318159999973432
+}
